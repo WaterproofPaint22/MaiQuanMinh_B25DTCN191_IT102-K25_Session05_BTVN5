@@ -5,7 +5,9 @@ int main(){
 	scanf("%d",&a);
 	if (a<=0 || a>=100){
 		printf("Tuoi khong hop le.");
-	}else if(a<6){
+		return 1;
+	}
+	if(a<6){
 		printf("Nguoi duoi 6 tuoi duoc mien phi tien ve.", b);
 	}else if(a>=6 && a<=18){
 		b = c * ((float)50 / 100);
